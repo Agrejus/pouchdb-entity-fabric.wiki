@@ -1,1 +1,4 @@
-Welcome to the pouchdb-entity-fabric wiki!
+PouchDB Entity Fabric is an abstraction layer that wraps [PouchDB](https://pouchdb.com/) and makes creating repeatable processes in PouchDB easier.  Often times using PouchDB, a repository layer needs to be created and adding new document types requires a new repository.  PouchDB Entity Fabric removes the need for these repository layers all together.  Let's get to the code:
+
+Contents:
+Getting Started
