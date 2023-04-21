@@ -12,7 +12,7 @@
 * > > [Context Data Access](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Data-Access)
 * > > > [Get All Documents](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Get-All-Documents)
 * > > > [Database Optimization](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Database-Optimization)
-* > > > [Saving Changes](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > > > [Saving Changes](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Saving-Changes)
 * > > > [Preview Changes](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Remove All Documents](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Destroy Database](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
