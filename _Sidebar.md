@@ -2,7 +2,7 @@
 * [Getting Started](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > [Create Data Context](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Create-Data-Context)
 * > [DbSet Declaration](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/DbSet-Declaration)
-* > [Entity Declaration](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > [Entity Declaration](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Entity-Declaration)
 * > [Saving Data](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > [Reading Data](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > [Deleting Data](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
