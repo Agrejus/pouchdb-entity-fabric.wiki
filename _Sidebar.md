@@ -32,7 +32,7 @@
 * > > > [Readonly](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Readonly)
 * > > > [Defaults](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Defaults)
 * > > > [Exclusions](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Exclusions)
-* > > > [Mapping](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > > > [Mapping](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Mapping)
 * > > > [Using an index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Extending/Adding/Overriding Functionality](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > [DbSet Data Access](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
