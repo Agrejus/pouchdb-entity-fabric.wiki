@@ -30,7 +30,7 @@
 * > > [DbSet Fluent API](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/DbSet-Fluent-API)
 * > > > [Declaring Document Ids](Declaring-document-id's)
 * > > > [Readonly](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Readonly)
-* > > > [Defaults](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > > > [Defaults](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Defaults)
 * > > > [Exclusions](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Mapping](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Using an index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
