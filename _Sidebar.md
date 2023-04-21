@@ -30,7 +30,7 @@
 * > > > > [Override Database Creation](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Override-Database-Creation)
 * > > > > [Override Database Operations](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Override-Database-Operations)
 * > [DbSet](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/DbSet)
-* > > [DbSet Creation](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > > [DbSet Creation](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/DbSet-Creation)
 * > > > [Keys](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > > [Auto Id Generation](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > > [Manual Id Generation](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
