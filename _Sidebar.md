@@ -21,7 +21,7 @@
 * > > > [Remove Document Tracking](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Remove-Document-Tracking)
 * > > > [Check for proxy](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Check-for-proxy)
 * > > > [Find a DbSet](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Find-a-DbSet)
-* > > [Indexes](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > > [Indexes](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Indexes)
 * > > > [Create an Index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Find an Index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Remove a Index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
