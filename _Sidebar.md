@@ -43,7 +43,7 @@
 * > > [Create Untracked Entity](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Create-Untracked-Entity)
 * > > [Using an index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Using-a-query-time-index)
 * > > [Mark entity as dirty](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Mark-entity-as-dirty)
-* > > [Experimental Document Splitting](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > > [Experimental Document Splitting](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Experimental-Document-Splitting)
 * [Work Arounds](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > [Web Workers](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Web-Workers)
 * > [Comlink](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Comlink)
