@@ -36,7 +36,7 @@
 * > > > [Using an index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Extending/Adding/Overriding Functionality](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > [Data Retrieval](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Data-Retrieval)
-* > > [Data Modification](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > > [Data Modification](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Data-Modification)
 * > > [Enable/Disable Change Tracking](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > [Document Matching](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > [Get DbSet Information](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
