@@ -8,7 +8,7 @@
 * > [Deleting Data](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Deleting-Data)
 * [Components](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Components)
 * > [Data Context](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Data-Context)
-* > > [Creation](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > > [Creation](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Creation)
 * > > [Data Access](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Get All Documents](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Database Optimization](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
