@@ -1,1 +1,1 @@
-Test
+A DbSet is a collection of specific documents with a corresponding document type.  A DbSet is responsible for data retrieval and persistance.  
