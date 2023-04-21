@@ -1,1 +1,1 @@
-Test
+PouchDB Entity Fabric consists of two main components, a `DataContext` and its `DbSets`.  A DataContext corresponds to one PouchDB database and a DbSet corresponds to a collection within that database.  DataContext and DbSets allow developers to interact with the data inside of the database.
