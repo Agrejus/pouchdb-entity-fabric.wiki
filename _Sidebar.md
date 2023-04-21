@@ -18,7 +18,7 @@
 * > > > [Destroy Database](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Destroy-Database)
 * > > > [Destroy all _deleted documents](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Destroy-all-_deleted-documents)
 * > > > [Merging Documents](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Merging-Documents)
-* > > > [Remove Document Tracking](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > > > [Remove Document Tracking](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Remove-Document-Tracking)
 * > > > [Check for proxy](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Find a DbSet](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > [Indexes](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
