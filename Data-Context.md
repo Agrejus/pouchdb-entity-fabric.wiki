@@ -1,1 +1,1 @@
-Test
+A DataContext allows developers to interact with an underlying PouchDB database.  It is important to note that this is a 1 to 1 relationship, one context per PouchDB.  Developers can declare/create as many contexts as they want.  DataContext's manage their internal DbSets via change tracking.  An entity can be retrieved from a DbSet, modified, and saved.  If `saveChanges` is not called, no data will be persisted.  There can be as many DbSets in a DataContext as developers wish.  DbSets are declared using the DbSet Fluent API
