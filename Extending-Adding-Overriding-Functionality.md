@@ -14,7 +14,7 @@ interface IMyFirstEntity extends IDbRecord<DocumentTypes> {
 
 export class PouchDbDataContext extends DataContext<DocumentTypes> {
     myFirstDbSet = this.dbset().default<IMyFirstEntity>(DocumentTypes.MyFirstDocument)
-        .defaults((Instance, props) => {
+        .extend((Instance, props) => {
             return new class extends Instance {
                 constructor() {
                     super(props)
@@ -45,7 +45,7 @@ interface IMyFirstEntity extends IDbRecord<DocumentTypes> {
 
 export class PouchDbDataContext extends DataContext<DocumentTypes> {
     myFirstDbSet = this.dbset().default<IMyFirstEntity>(DocumentTypes.MyFirstDocument)
-        .defaults((Instance, props) => {
+        .extend((Instance, props) => {
             return new class extends Instance {
                 constructor() {
                     super(props)
