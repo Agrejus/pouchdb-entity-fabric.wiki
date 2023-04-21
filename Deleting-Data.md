@@ -1,4 +1,4 @@
-A DataContext will not persist any changes until `saveChanges` is called.  When a document is removed from a DbSet, it is not yet saved.  Once `saveChanges` is called, the data will be removed from PouchDB
+A DataContext will not persist any changes until `saveChanges` is called.  When a document is removed from a DbSet, it is not yet saved.  Once `saveChanges` is called, the data will be removed from PouchDB.  The document must exist in PouchDB for it to be removed
 
 ```typescript
 import { DataContext } from 'pouchdb-entity-fabric';
