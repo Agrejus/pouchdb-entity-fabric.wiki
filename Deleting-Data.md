@@ -13,7 +13,7 @@ interface IMyFirstEntity extends IDbRecord<DocumentTypes> {
 }
 
 export class PouchDbDataContext extends DataContext<DocumentTypes> {
-    myFirstDbSet = this.dbset<IMyFirstEntity>(DocumentTypes.MyFirstDocument).create();
+    myFirstDbSet = this.dbset().default<IMyFirstEntity>(DocumentTypes.MyFirstDocument).create();
 }
 
 const context = new PouchDbDataContext();
