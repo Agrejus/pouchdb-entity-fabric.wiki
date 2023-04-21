@@ -25,7 +25,7 @@
 * > > > [Create an Index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Create-an-Index)
 * > > > [Find an Index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Find-an-Index)
 * > > > [Remove a Index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Remove-a-Index)
-* > > [Advanced Context](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > > [Advanced Context](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Advanced-Context)
 * > > > [Context Overrides](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > > [Override Database Creation](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > > [Override Database Operations](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
