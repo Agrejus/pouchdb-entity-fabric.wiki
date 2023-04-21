@@ -13,6 +13,7 @@ export class PouchDbDataContext extends DataContext<DocumentTypes> {
 ```
 
 If you want to change the name of the database, please use the constructor in the DataContext
+```typescript
 export class PouchDbDataContext extends DataContext<DocumentTypes> {
 
     constructor() {
@@ -21,3 +22,4 @@ export class PouchDbDataContext extends DataContext<DocumentTypes> {
 
     // DbSets will be declared here
 }
+```
