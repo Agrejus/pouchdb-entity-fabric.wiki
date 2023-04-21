@@ -41,7 +41,7 @@
 * > > [Document Matching](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Document-Matching)
 * > > [Get DbSet Information](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Get-DbSet-Information)
 * > > [Create Untracked Entity](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Create-Untracked-Entity)
-* > > [Using an index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Using-an-index)
+* > > [Using an index](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Using-a-query-time-index)
 * > > [Mark entity as dirty](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > [Experimental](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Document Splitting](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
