@@ -1,4 +1,4 @@
-Create a new data context class by inheriting from DataContext<> and create a document type enum.
+Create a new data context class by inheriting from `DataContext<>` and create a document type enum.
 
 ```typescript
 import { DataContext } from 'pouchdb-entity-fabric';
