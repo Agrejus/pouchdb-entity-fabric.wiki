@@ -9,7 +9,7 @@
 * [Components](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Components)
 * > [Data Context](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Data-Context)
 * > > [Creation](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Creation)
-* > > [Data Access](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > > [Data Access](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Data-Access)
 * > > > [Get All Documents](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Database Optimization](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > > > [Saving Changes](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
