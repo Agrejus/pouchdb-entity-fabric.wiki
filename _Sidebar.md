@@ -45,5 +45,5 @@
 * > > [Mark entity as dirty](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Mark-entity-as-dirty)
 * > > [Experimental Document Splitting](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * [Work Arounds](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
-* > [Web Workers](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
-* > [Comlink](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
+* > [Web Workers](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Web-Workers)
+* > [Comlink](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Comlink)
