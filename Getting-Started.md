@@ -1,4 +1,4 @@
-To get started with PouchDB Entity Fabric, create a new data context class by inheriting from `DataContext<>`, create a document type enum, create interface for the entities, and declare your dbset's as properties.  Full example below:
+PouchDB Entity Fabric uses the concept of a DataContext and DbSet's.  A DataContext points to one PouchDB database and a DbSet points to different document collections within that database.  A DataContext has a generic argument that corresponds to the allowed document types that can be used for the DbSets.  To get started, [create](s) your first data context
 
 ```typescript
 import { DataContext } from 'pouchdb-entity-fabric';
