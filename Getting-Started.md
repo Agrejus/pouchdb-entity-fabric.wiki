@@ -1,0 +1,3 @@
+PouchDB Entity Fabric is meant to look and feel very similiar to .NET's Entity Framework.  Concepts like DataContext and DbSet exist, along with adding and saving entities in the same fashion.  To get started, it is as easy as creating a new DataContext and declaring a DbSet.  Please visit the [Create DataContext](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Create-Data-Context) page for an example.  
+
+Aside from all of the typical CRUD operations, PEF also offers customization of the DataContext and/or DbSets.  They can be extended to add more functionality, or new functionality can be declared.  Things like data mapping, readonly, key declaration, defaults, extensions are already built in.  Please visit the rest of the documentation to see what is possible!
