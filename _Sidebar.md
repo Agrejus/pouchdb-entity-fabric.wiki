@@ -1,4 +1,5 @@
 [Introduction](https://github.com/Agrejus/pouchdb-entity-fabric/wiki)
+* [Version Changes](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Version-Changes)
 * [Getting Started](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Getting-Started)
 * > [Create Data Context](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/Create-Data-Context)
 * > [DbSet Declaration](https://github.com/Agrejus/pouchdb-entity-fabric/wiki/DbSet-Declaration)
