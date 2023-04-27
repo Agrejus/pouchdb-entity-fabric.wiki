@@ -1,3 +1,9 @@
+### 2.0.0 -> 2.0.2
+
+### 2.0.0 -> 2.0.1
+
+### 1.4.5 -> 2.0.0
+
 ### 1.4.4 -> 1.4.5 
 - Fixed bug with `.upsert()` when spreading two objects with optional property
 - Added `markDirty()` to `DbSet`.  Allows users to force an object to be marked as dirty so it can be saved
