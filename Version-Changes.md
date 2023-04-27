@@ -1,8 +1,22 @@
 ### 2.0.0 -> 2.0.2
+- Renamed `withoutReference()` to `lazy()` on a SplitDbSet
+- Renamed `withOnlyFromReference()` to `include()` on a SplitDbSet
 
 ### 2.0.0 -> 2.0.1
+- Added `withOnlyFromReference()` to a DbSet to allow for lazy loading of certain properties from the SplitDbSet
 
 ### 1.4.5 -> 2.0.0
+- Internal rewrite of core code
+- Changed how a `DbSet` is initialized.  
+- Added Experimental Data Context with document splitting allowing for full deletions
+    - Introduces split and unmanaged split db sets
+- Removed deprecated properties and functions
+- Changed `pouchdb`, `pouchdb-adapter-memory`, and `pouchdb-find` to peer dependencies
+- Added a `query` function on DbSets
+- Removed event registration, should use DbSet extenders instead
+- Fixed bug in mapping
+- Exported new `types` property from a `DbSet` so dev's can get the exact result and modification types
+
 
 ### 1.4.4 -> 1.4.5 
 - Fixed bug with `.upsert()` when spreading two objects with optional property
